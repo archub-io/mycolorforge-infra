@@ -16,7 +16,6 @@ rules:
       - pods/log
       - services
       - configmaps
-      - secrets
       - namespaces
       - events
     verbs: ["get", "list", "watch"]
